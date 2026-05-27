@@ -1,15 +1,13 @@
 @ECHO OFF
 SETLOCAL ENABLEDELAYEDEXPANSION
 
-ECHO "INFINEON TC399X"
-
 ::=============================================================================
 :: Define Drive/Path Pairs (drive:[PATH])
 ::=============================================================================
-set         "drives=T:[D:\02_Projects\01_TC399X_P],"
-set "drives=!drives!R:[D:\02_Projects\11_RTE],"
-set "drives=!drives!W:[D:\51_Workspace\WS],"
-set "drives=!drives!E:[D:\02_Projects\01_TC399X_MW]"
+set         "drives=T:[<PATH>],"
+set "drives=!drives!R:[<PATH>],"
+set "drives=!drives!W:[<PATH>],"
+set "drives=!drives!E:[<PATH>]"
 
 ::=============================================================================
 :: Loop through all drives and mount them
